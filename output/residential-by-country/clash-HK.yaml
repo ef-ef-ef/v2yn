@@ -5,20 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  server: 479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com
+  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: 96c798f6-4645-11ee-b8a1-f23c9164ca5d
-  sni: 479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com
+  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
+  sni: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 5641sdds.df6h451rh.xin
+  server: 8aeab52c-tnhmo0-tohhws-zn8y.nw4.hyhuawei.com
   port: 443
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
+  type: hysteria2
+  password: 44e76f8c-7362-11ec-bb74-f23c9164ca5d
+  sni: 8aeab52c-tnhmo0-tohhws-zn8y.nw4.hyhuawei.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES

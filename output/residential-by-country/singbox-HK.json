@@ -6,24 +6,24 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com",
+      "server": "794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com",
       "server_port": 443,
-      "password": "96c798f6-4645-11ee-b8a1-f23c9164ca5d",
+      "password": "ba64cdc5-c79a-326d-8e63-6903be8183a1",
       "tls": {
         "enabled": true,
-        "server_name": "479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com",
+        "server_name": "794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com",
         "insecure": true
       }
     },
     {
-      "type": "anytls",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-      "server": "5641sdds.df6h451rh.xin",
+      "server": "8aeab52c-tnhmo0-tohhws-zn8y.nw4.hyhuawei.com",
       "server_port": 443,
-      "password": "0324fbc29561",
+      "password": "44e76f8c-7362-11ec-bb74-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "images.ctfassets.net",
+        "server_name": "8aeab52c-tnhmo0-tohhws-zn8y.nw4.hyhuawei.com",
         "insecure": true
       }
     },
