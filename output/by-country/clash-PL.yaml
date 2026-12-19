@@ -19,8 +19,8 @@ proxies:
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   tls: true
   servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  skip-cert-verify: true
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
@@ -38,8 +38,8 @@ proxies:
   servername: c739cet.pl6.hopnode.icu
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 178.95.224.8
-  port: 1270
+  server: 178.95.224.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -49,7 +49,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 178.95.224.6
+  server: 178.95.224.15
   port: 11371
   udp: true
   type: vmess
