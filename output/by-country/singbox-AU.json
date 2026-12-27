@@ -6,17 +6,13 @@
     {
       "type": "vless",
       "tag": "🇦🇺 澳大利亚 (Australia) 01 - xiaohe",
-      "server": "104.18.99.69",
+      "server": "104.17.187.57",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
         "server_name": "xx.jimobenpao.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -29,7 +25,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 02 - xiaohe",
-      "server": "158.173.18.9",
+      "server": "158.173.18.209",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -37,7 +33,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 03 - xiaohe",
-      "server": "158.173.18.209",
+      "server": "158.173.18.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -65,11 +61,7 @@
       "server_port": 8443,
       "uuid": "cc6d1712-d08a-4462-b468-772f3aa772d9",
       "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "203.57.51.177"
-        }
+        "type": "ws"
       }
     },
     {
